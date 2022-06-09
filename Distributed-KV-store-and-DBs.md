@@ -1,6 +1,6 @@
 # Distributed KV Store
 
-KV store, a.k.a. key-value database, is a type of data software program that stores data as a set of unique identifiers, each of which has associated value. This data pairing is known as key-value pair, or k-v in short. Typical ops it supports are get, put.
+KV store, a.k.a. key-value database, is a type of data software program that stores data as a set of unique identifiers, each of which has associated value. This data pairing is known as key-value pair, or k-v in short. Typical ops it supports are get, put. See [DB-Engines Ranking of Key-value Stores](https://db-engines.com/en/ranking/key-value+store).
 
 KV stores, due to its simplicity (only cares for single primary key, no complex aggregation), are very fast for read and write operations. KV store is very flexible too, no rigid constraints are imposed upon value by KV store itself. 
 
