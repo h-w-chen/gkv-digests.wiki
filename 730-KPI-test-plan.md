@@ -39,6 +39,19 @@
 | %read | 33% | single key read |
 | %query | 33% | multi keys range query |
 
+## Output KPI
+```
+(sample output) Takes(s): 0.3, Count: 1000, OPS: 3788.4, Avg(us): 234, Min(us): 157, Max(us): 7175, 99th(us): 685, 99.9th(us): 5971, 99.99th(us): 7175
+```
+
+available KPI
+| name | note |
+| ---- | ---- |
+| throughput | OPS (op per sec |
+| average latency | |
+| min latency | | 
+| max latency | |
+| percentile latency distribution | 99%, 99.9% |
 
 ## Configuration target
 plan to run tests at AWS
@@ -50,3 +63,8 @@ plan to run tests at AWS
 ## Testing tools and facilities
 * go-ycsb w/ rkv driver
 * jaeger
+
+Testing procedure
+```
+go-ycsb load rkv -P workload/workloada
+```
