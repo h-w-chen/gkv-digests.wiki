@@ -41,6 +41,7 @@
 
 
 ## Configuration target
+plan to run tests at AWS
 * 1 rkv service
 * 2 backend redis servers
   * in local region
